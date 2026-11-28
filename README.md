@@ -105,9 +105,9 @@ cd cpu-pipeline-cache-visualizer
 Open index.html in any web browser.
 
 
-
 6. Cabaran Simulator FTSM Deliverables Checklist
 Deliverable ItemStatusDetails / LocationGitHub Pages LinkReadyHosted live web simulator URLGitHub Repository LinkReadySource code repositoryDemo Video (2-3 mins)PlannedWalkthrough of pipeline hazards & cache address mappingDocumentation (README.md)IncludedComplete system overview and mathematical formulas
+
 
 7. License
 This project is released under the MIT License.
