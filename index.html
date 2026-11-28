@@ -1,14 +1,1 @@
-CABARAN SIMULATOR FTSM - SIMULATION REPORT
-Pipeline Forwarding,Enabled
-Pipeline Total Cycles,9
-Pipeline Stalls,1
 
-PIPELINE TIMELINE
-Instruction,C1,C2,C3,C4,C5,C6,C7,C8,C9
-"LW R1, 0(R2)",IF,ID,EX,MEM,WB,,,,
-"ADD R3, R1, R4",,IF,ID,STALL,EX,MEM,WB,,
-"SUB R5, R3, R6",,,IF,STALL,ID,EX,MEM,WB,
-"SW R5, 4(R2)",,,,,IF,ID,EX,MEM,WB
-
-CACHE ACCESS TRACE
-Access #,Address Hex,Tag Hex,Set Index,Offset,Verdict,Notes
